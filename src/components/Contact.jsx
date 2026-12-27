@@ -4,8 +4,7 @@ import useSectionReveal from "../hooks/useSectionReveal";
 const EMAIL = "iscondiaye199@gmail.com";
 const PHONE_DISPLAY = "+221 76 732 32 92";
 const PHONE_HREF = "tel:+221767323292";
-// TODO : remplacer par l'URL de ton vrai profil GitHub
-const GITHUB_URL = "https://github.com/ton-compte";
+const GITHUB_URL = "https://github.com/ibrandiaye199";
 
 function Contact() {
   const [sectionRef, revealed] = useSectionReveal();
